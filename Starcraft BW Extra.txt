@@ -1,0 +1,610 @@
+# All
+rez\firstrandomfile.dummy
+rez\secondrandomfile.dummy
+
+# Starcraft+BW PT-BR
+campaign\expterran\terran03\staredit\wav\t3m02gal.wav
+campaign\terran\tutorial\staredit\wav\t0b06tad.wav
+files\battled.snp
+files\scupdate.cnt
+files\scupdate.hlp
+files\SEditPTB.loc
+files\standardd.snp
+files\stormd.dll
+music\mengskvictory.wav
+music\scintr22.wav
+music\text.wav
+music\vocals.wav
+rez\gluconn.tbl
+scripts\crdt_lst.txt
+setupdat\gamemenu.bin
+
+# SCJ Beta
+files\font\fontbig.jfn
+files\font\fontmed.jfn
+files\font\fontsmall.jfn
+files\Sdlg.dll
+files\StarCraftJ.exe
+multimaps\oldladder\(4)Dire Straits.scm
+multimaps\oldladder\(4)Lost Temple.scm
+multimaps\oldladder\(4)Rivalry.scm
+setupdat\font\fontbig.jfn
+setupdat\font\fontmed.jfn
+setupdat\font\fontsmall.jfn
+setupdat\scr_source.vis
+setupdat\scuninJ.exe
+setupdat\scuninJ.pif
+sound\protoss\fenixd\ufddth00.wav
+sound\zerg\zergling\wavlist.txt
+
+# Beta Stardat.mpq
+cursor\z_arrow.cur
+glue\battle.net\generic\icons\but_radio.pcx
+glue\battle.net\icons\dealie.pcx
+glue\battle.net\icons\rad_pressed.pcx
+glue\battle.net\icons\rad_unpressed.pcx
+sound\bullet\oldzhyfir00.wav
+sound\bullet\shockcnn.wav
+sound\misc\outofnydus.wav
+sound\misc\tmasti00.wav
+sound\terran\marine\tmapss00.sfk
+tileset\badlands\yellow.pcx
+triggers\greed.trg
+unit\terran\tghcloak.grp
+
+# Spanish Starcraft
+campaign\protoss\tutorial\staredit\wav\p1b01pad.pk
+files\readme.gid
+files\scupdate.gid
+files\staredit.gid
+music\pdefeat.pk
+music\prdyroom.pk
+music\protoss2.pk
+music\terran2.pk
+music\terran3.pk
+music\zerg3.pk
+setupdat\setupraw.exe
+smk\SMACKPLY.EXE
+sound\protoss\templar\pteyes04.wav
+templates\gametemplate.exe
+
+# Starcraft+Broodwar ITA
+campaign\expprotoss\protoss01\staredit\wav\p1m31zer.wav
+campaign\expprotoss\protoss03\staredit\wav\p3m24zke.wav
+multimaps\scenario\(8)star fortress.scm
+setupdat\95\vssver.scc
+setupdat\audio\vssver.scc
+setupdat\font\vssver.scc
+setupdat\images\vssver.scc
+setupdat\nt\vssver.scc
+setupdat\vssver.scc
+sound\protoss\arbiter\pabhlp00.wav
+sound\protoss\arbiter\pabhlp01.wav
+sound\protoss\dragoon\pdrpss04.wav
+sound\protoss\templar\ptemov01.wav
+sound\terran\marine\tvepss06.wav
+
+# ITA BW setupdat
+setupdatolditfiles\95\comctl32.dll
+setupdatolditfiles\95\vssver.scc
+setupdatolditfiles\audio\battlenetclick.wav
+setupdatolditfiles\audio\installermusic.wav
+setupdatolditfiles\audio\mousedown.wav
+setupdatolditfiles\audio\mouseover.wav
+setupdatolditfiles\audio\vssver.scc
+setupdatolditfiles\bwunin.exe
+setupdatolditfiles\bwunin.pif
+setupdatolditfiles\cleanup.ins
+setupdatolditfiles\debug.ins
+setupdatolditfiles\defaults.vis
+setupdatolditfiles\directx.ins
+setupdatolditfiles\font\font.ccd
+setupdatolditfiles\font\font16.fnt
+setupdatolditfiles\font\font16x.fnt
+setupdatolditfiles\font\font32.fnt
+setupdatolditfiles\font\vssver.scc
+setupdatolditfiles\gen\allied.lst
+setupdatolditfiles\gen\broodwar.lst
+setupdatolditfiles\gen\bwladder.lst
+setupdatolditfiles\gen\ladder.lst
+setupdatolditfiles\gen\oldladder.lst
+setupdatolditfiles\gen\webmaps.lst
+setupdatolditfiles\gendefs.ins
+setupdatolditfiles\images\install.pcx
+setupdatolditfiles\images\vssver.scc
+setupdatolditfiles\inst_files.ins
+setupdatolditfiles\inst_gen.ins
+setupdatolditfiles\inst_regs.ins
+setupdatolditfiles\inst_sys.ins
+setupdatolditfiles\inst.ins
+setupdatolditfiles\inst.vis
+setupdatolditfiles\installed.ins
+setupdatolditfiles\instcc.exe
+setupdatolditfiles\instgen.ins
+setupdatolditfiles\iswinnt.ins
+setupdatolditfiles\license.txt
+setupdatolditfiles\mainplay.vis
+setupdatolditfiles\noboot.dat
+setupdatolditfiles\normal.ins
+setupdatolditfiles\nt\comctl32.dll
+setupdatolditfiles\nt\vssver.scc
+setupdatolditfiles\prepbrood.ins
+setupdatolditfiles\riched20.dll
+setupdatolditfiles\savetemp.ins
+setupdatolditfiles\scr_blizzard.vis
+setupdatolditfiles\scr_isp.vis
+setupdatolditfiles\scr_main.vis
+setupdatolditfiles\scr_options.vis
+setupdatolditfiles\scunin.exe
+setupdatolditfiles\scunin.pif
+setupdatolditfiles\setup.vis
+setupdatolditfiles\single.ins
+setupdatolditfiles\spawn.ins
+setupdatolditfiles\spawn.vis
+setupdatolditfiles\strings.ins
+setupdatolditfiles\upgrade.ins
+setupdatolditfiles\upgrade.vis
+setupdatolditfiles\vssver.scc
+
+# ESP BW setupdat
+setupdat_working_sp\95\comctl32.dll
+setupdat_working_sp\audio\battlenetclick.wav
+setupdat_working_sp\audio\installermusic.wav
+setupdat_working_sp\audio\mousedown.wav
+setupdat_working_sp\audio\mouseover.wav
+setupdat_working_sp\bwunin.exe
+setupdat_working_sp\bwunin.pif
+setupdat_working_sp\cleanup.ins
+setupdat_working_sp\debug.ins
+setupdat_working_sp\defaults.vis
+setupdat_working_sp\directx.ins
+setupdat_working_sp\font\font.ccd
+setupdat_working_sp\font\font16.fnt
+setupdat_working_sp\font\font16x.fnt
+setupdat_working_sp\font\font32.fnt
+setupdat_working_sp\gen\allied.lst
+setupdat_working_sp\gen\broodwar.lst
+setupdat_working_sp\gen\bwladder.lst
+setupdat_working_sp\gen\ladder.lst
+setupdat_working_sp\gen\oldladder.lst
+setupdat_working_sp\gen\webmaps.lst
+setupdat_working_sp\gendefs.ins
+setupdat_working_sp\images\install.pcx
+setupdat_working_sp\INST_F~1.$$$
+setupdat_working_sp\inst_files.ins
+setupdat_working_sp\inst_gen.ins
+setupdat_working_sp\inst_regs.ins
+setupdat_working_sp\inst_sys.ins
+setupdat_working_sp\inst.ins
+setupdat_working_sp\inst.vis
+setupdat_working_sp\installed.ins
+setupdat_working_sp\instcc.exe
+setupdat_working_sp\instgen.ins
+setupdat_working_sp\iswinnt.ins
+setupdat_working_sp\license.txt
+setupdat_working_sp\mainplay.vis
+setupdat_working_sp\noboot.dat
+setupdat_working_sp\normal.ins
+setupdat_working_sp\nt\comctl32.dll
+setupdat_working_sp\prepbrood.ins
+setupdat_working_sp\riched20.dll
+setupdat_working_sp\savetemp.ins
+setupdat_working_sp\scr_blizzard.vis
+setupdat_working_sp\scr_isp.vis
+setupdat_working_sp\scr_main.vis
+setupdat_working_sp\scr_options.vis
+setupdat_working_sp\scunin.exe
+setupdat_working_sp\scunin.pif
+setupdat_working_sp\setup.vis
+setupdat_working_sp\single.ins
+setupdat_working_sp\spawn.ins
+setupdat_working_sp\spawn.vis
+setupdat_working_sp\STRINGS.$$$
+setupdat_working_sp\strings.ins
+setupdat_working_sp\upgrade.ins
+setupdat_working_sp\upgrade.vis
+setupdat_working_sp\vssver.scc
+setupdat\INST_F~1.$$$
+setupdat\STRINGS.$$$
+
+# French SC+BW
+newmusic\pdefeat.wav
+newmusic\prdyroom.wav
+newmusic\protoss1.wav
+rez\gluAll.txt
+rez\stat_txt.h
+rez\stat_txt.txt
+rez\tips.h
+sound\protoss\darchon\pdawht011.wav
+sound\protoss\darchon\pdawht021.wav
+sound\protoss\darchon\pdawht031.wav
+
+# German
+campaign\expterran\terran07\staredit\wav\t7m06stu.wav
+campaign\protoss\protoss01\staredit\wav\P1M20ufe.wav
+campaign\protoss\protoss10\staredit\wav\PAM01uta.wav
+files\localold.dll
+files\StarEdit.fts
+sound\protoss\darchon\pdardy01.wav
+sound\terran\raynorm\tmardy00.wav
+
+# .lst files from some leaked SC beta patches (that aren't in the original listfile)
+(2)Guardians.scm
+(4)Dire Straights.scm
+(4)Reverends Eye.scm
+(4)Ruins of Ancients.scm
+(5)Mirages.scm
+(5)Total Islands.scm
+(6)Two River.scm
+(8)Islanders.scm
+(8)Isle Chain.scm
+(8)Lava Dava.scm
+ACritter.grp
+archon.grp
+archonT.lol
+AshWorld.CV5
+Badlands-nc.CV5
+Badlands.CV5
+BCritter.grp
+campaign\protoss01.scm
+campaign\protoss02.scm
+campaign\protoss03.scm
+campaign\protoss04.scm
+campaign\protoss05.scm
+campaign\protoss06.scm
+campaign\protoss07.scm
+campaign\protoss08.scm
+campaign\protoss09.scm
+campaign\protoss10.scm
+campaign\terran01.scm
+campaign\terran02.scm
+campaign\terran03.scm
+campaign\terran04.scm
+campaign\terran05.scm
+campaign\terran06.scm
+campaign\terran07.scm
+campaign\terran08.scm
+campaign\terran09.scm
+campaign\terran10.scm
+campaign\terran11.scm
+campaign\terran12.scm
+campaign\zerg01.scm
+campaign\zerg02.scm
+campaign\zerg03.scm
+campaign\zerg04.scm
+campaign\zerg05.scm
+campaign\zerg06.scm
+campaign\zerg07.scm
+campaign\zerg08.scm
+campaign\zerg09.scm
+campaign\zerg10.scm
+Capture The Flag(1).got
+Civilian.grp
+cmbc.pcx
+cmbl.pcx
+cmbr.pcx
+CTF.trg
+dark.pcx
+dark.qcx
+dark.rcx
+dark.scx
+dark.tcx
+DEBUG.INS
+dswarm.grp
+dtemplar.grp
+ebbCloud.grp
+emsBeam.grp
+font10.FNT
+font12.FNT
+geysmoS1.grp
+Greed(1).got
+Greed(2).got
+Greed(3).got
+Greed(4).got
+Greed10.trg
+Greed15.trg
+Greed20.trg
+Greed5.trg
+grpwire.grp
+halmind.grp
+help_txt.tbl
+Inst_Files.ins
+Inst_Sys.ins
+Install.CV5
+JCritter.grp
+Jungle-nc.CV5
+Jungle.CV5
+KerrChry.grp
+lshield.los
+Lurker.grp
+Lurker.lof
+Melee(1).got
+Min01.grp
+min01Sha.grp
+Min02.grp
+min02Sha.grp
+Min03.grp
+min03Sha.grp
+msv2all.vxp
+multimaps.lst
+multimaps\(2)Discovery.scm
+multimaps\(2)Guardians.scm
+multimaps\(2)Solar Station.scm
+multimaps\(4)Dire Straights.scm
+multimaps\(4)Dire Straits.scm
+multimaps\(4)Red Canyons.scm
+multimaps\(4)Reverends Eye.scm
+multimaps\(4)Ruins of Ancients.scm
+multimaps\(5)Mirages.scm
+multimaps\(5)Total Islands.scm
+multimaps\(6)Two River.scm
+multimaps\(8)Islanders.scm
+multimaps\(8)Isle Chain.scm
+multimaps\(8)Lava Dava.scm
+multimaps\(8)Volcanic Wonderland.scm
+mvoice.vxp
+nciShad.grp
+NCrFid00.smk
+NCrTlk00.smk
+nddSha2.grp
+nddShad.grp
+newaccount.pcx
+nflSha2.grp
+nflShad.grp
+nkeSha2.grp
+nkeShad.grp
+nkhSha2.grp
+nkhShad.grp
+npsSha2.grp
+npsShad.grp
+od022.grp
+od032.grp
+od048.grp
+od062.grp
+od072.grp
+od094.grp
+od110.grp
+od122.grp
+One on One(1).got
+options.bin
+OutOfGas.wav
+pacBuild.grp
+parMin00.wav
+pasBuild.grp
+pbaBuild.grp
+pbeBuild.grp
+pCircle.grp
+pCirGlow.grp
+pfoBuild.grp
+pgaBuild.grp
+Platform.CV5
+ppyBuild.grp
+protoss01.scm
+protoss02.scm
+protoss03.scm
+protoss04.scm
+protoss05.scm
+protoss06.scm
+protoss07.scm
+protoss08.scm
+protoss09.scm
+protoss10.scm
+pstBuild.grp
+pteShad.grp
+report bugs.url
+Rez\standing.bin
+sbaLarge.grp
+sbaSmall.grp
+Scr_Options.vis
+Slaughter(1).got
+Slaughter(2).got
+Slaughter(3).got
+Slaughter(4).got
+Slaughter15.trg
+Slaughter30.trg
+Slaughter45.trg
+Slaughter60.trg
+sshield.los
+standing.bin
+StarUnin.exe
+statport.bin
+statres.bin
+strings.ins
+Sudden Death(1).got
+SuddenDeath.trg
+tccShad.grp
+tCircle.grp
+tCirGlow.grp
+tconsole.pcx
+Team Capture The Flag(1).got
+Team Capture The Flag(2).got
+Team Capture The Flag(3).got
+Team Free For All(1).got
+Team Free For All(2).got
+Team Free For All(3).got
+Team Melee(1).got
+Team Melee(2).got
+Team Melee(3).got
+templar.grp
+terran01.scm
+terran02.scm
+terran03.scm
+terran04.scm
+terran05.scm
+terran06.scm
+terran07.scm
+terran08.scm
+terran09.scm
+terran10.scm
+terran11.scm
+terran12.scm
+tips.tbl
+UDtFid00.smk
+UDtFid01.smk
+UDtFid02.smk
+UDtTlk00.smk
+UDtTlk01.smk
+UDtTlk02.smk
+UF1Fid00.smk
+UF1Tlk00.smk
+UF2Fid00.smk
+UF2Tlk00.smk
+UF3Fid00.smk
+UF3Tlk00.smk
+UF4Fid00.smk
+UF4Tlk00.smk
+UF5Fid00.smk
+UF5Tlk00.smk
+UF6Fid00.smk
+UF6Tlk00.smk
+UF7Fid00.smk
+UF7Tlk00.smk
+UF8Fid00.smk
+UF8Tlk00.smk
+UGhost.grp
+ughShad.grp
+UIKerr.grp
+unit\protoss\pCircle.grp
+unit\terran\tCircle.grp
+unit\zerg\zCircle.grp
+vadagc.vxp
+vct32150.dll
+vfonts.vxp
+wirefram.grp
+zbShad.grp
+zchShad.grp
+zCircle.grp
+zconsole.pcx
+ZDrMin00.wav
+zegShad.grp
+zerg01.scm
+zerg02.scm
+zerg03.scm
+zerg04.scm
+zerg05.scm
+zerg06.scm
+zerg07.scm
+zerg08.scm
+zerg09.scm
+zerg10.scm
+zluShad.grp
+znyShad.grp
+ZQuEns00.wav
+
+# Diffs from https://github.com/jcfieldsdev/mpq-list-files/blob/master/www/files/scbw.txt
+files.lst
+glue\battle.net\backgrounds\registeremail.pcx
+kbk_2.cnd
+kbk.cnd
+league_0.cnd
+rez\minimappreview.bin
+staredit\blizzard_2.cnd
+staredit\wav\aftershock.wav
+staredit\wav\are you ready.wav
+staredit\wav\christmas carol.wav
+staredit\wav\dropship.wav
+staredit\wav\dropship2.wav
+staredit\wav\explo3.wav
+staredit\wav\explo4.wav
+staredit\wav\exploding crystal.wav
+staredit\wav\god bless us, every one.wav
+staredit\wav\happy holidays.wav
+staredit\wav\klaxon.wav
+staredit\wav\look!  a puppy!.wav
+staredit\wav\merry christmas.wav
+staredit\wav\new alert.wav
+staredit\wav\newbunker2.wav
+staredit\wav\nullsound.wav
+staredit\wav\pdtwht02.wav
+staredit\wav\ppwrdown.wav
+staredit\wav\prescue.wav
+staredit\wav\priority alert.wav
+staredit\wav\pshtra00.wav
+staredit\wav\pshtra01.wav
+staredit\wav\puppy barking.wav
+staredit\wav\puppy.wav
+staredit\wav\rescue.wav
+staredit\wav\t0b00tad.wav
+staredit\wav\t0b01tad.wav
+staredit\wav\t0b02tad.wav
+staredit\wav\t0b03tad.wav
+staredit\wav\t0b04tad.wav
+staredit\wav\t0b05tad.wav
+staredit\wav\t0b60tad.wav
+staredit\wav\t0m00tad.wav
+staredit\wav\t0m01tad.wav
+staredit\wav\t0m02tad.wav
+staredit\wav\t0m03tad.wav
+staredit\wav\t0m04tad.wav
+staredit\wav\t0m05tad.wav
+staredit\wav\t0m06tad.wav
+staredit\wav\t0m07tad.wav
+staredit\wav\t0m21tad.wav
+staredit\wav\t0m22tad.wav
+staredit\wav\t0m30tma.wav
+staredit\wav\t0m31tma.wav
+staredit\wav\t1b00tad.wav
+staredit\wav\t1b01umc.wav
+staredit\wav\t1m00tma.wav
+staredit\wav\t1m01umc.wav
+staredit\wav\t1m20ucc.wav
+staredit\wav\t1m21umc.wav
+staredit\wav\t1m22ucc.wav
+staredit\wav\t1m40tma.wav
+staredit\wav\t2b00tad.wav
+staredit\wav\t2b01umc.wav
+staredit\wav\t2b02ucc.wav
+staredit\wav\t2m00ucg.wav
+staredit\wav\t2m20ucf.wav
+staredit\wav\t3b00ucc.wav
+staredit\wav\t3b01umc.wav
+staredit\wav\t3b02ucc.wav
+staredit\wav\t3m00ucf.wav
+staredit\wav\t3m10ucc.wav
+staredit\wav\t3m20tma.wav
+staredit\wav\t3m30tma.wav
+staredit\wav\t3m40tma.wav
+staredit\wav\t3m50tma.wav
+staredit\wav\t3m60tma.wav
+staredit\wav\t3m70tma.wav
+staredit\wav\t3m80uci.wav
+staredit\wav\t3m90tma.wav
+staredit\wav\t3ma0tci.wav
+staredit\wav\t4b00ucc.wav
+staredit\wav\t4b01tad.wav
+staredit\wav\t4b02umc.wav
+staredit\wav\t4m70tad.wav
+staredit\wav\t5b00umc.wav
+staredit\wav\t5b01ucc.wav
+staredit\wav\t5b02umc.wav
+staredit\wav\t5b03ucc.wav
+staredit\wav\t5m00ucc.wav
+staredit\wav\tdrtra00.wav
+staredit\wav\the eighth day.wav
+staredit\wav\the eleventh day.wav
+staredit\wav\the fifth day.wav
+staredit\wav\the first day.wav
+staredit\wav\the fourth day.wav
+staredit\wav\the ninth day.wav
+staredit\wav\the second day.wav
+staredit\wav\the seventh day.wav
+staredit\wav\the sixth day.wav
+staredit\wav\the tenth day.wav
+staredit\wav\the third day.wav
+staredit\wav\the twelfth day.wav
+staredit\wav\tnsfir00.wav
+staredit\wav\tnshit00.wav
+staredit\wav\transmission.wav
+staredit\wav\trescue.wav
+staredit\wav\tscyes01.wav
+staredit\wav\turretdown.wav
+staredit\wav\tveemp00.wav
+staredit\wav\unitdrop.wav
+staredit\wav\voting.wav
+staredit\wav\you lose.wav
+staredit\wav\you win.wav
+staredit\wav\you've been naughty.wav
+staredit\wav\zdewht01.wav
+staredit\wav\zhywht02.wav
+staredit\wav\zrescue.wav
+tourn_1.cnd
